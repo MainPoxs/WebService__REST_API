@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\aspnet\\HelloApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7412BFC7-0D47-402B-A73A-B181004DB6CF}|HelloApp\\HelloApp.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\aspnet\\helloapp\\helloapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7412BFC7-0D47-402B-A73A-B181004DB6CF}|HelloApp\\HelloApp.csproj|solutionrelative:helloapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7412BFC7-0D47-402B-A73A-B181004DB6CF}|HelloApp\\HelloApp.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\aspnet\\helloapp\\helloapp\\services\\adplatformservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7412BFC7-0D47-402B-A73A-B181004DB6CF}|HelloApp\\HelloApp.csproj|solutionrelative:helloapp\\services\\adplatformservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3386D7F-0666-4D2E-9045-CB2E9C617CBB}|Test\\Test.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\aspnet\\helloapp\\test\\adplatformservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3386D7F-0666-4D2E-9045-CB2E9C617CBB}|Test\\Test.csproj|solutionrelative:test\\adplatformservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7412BFC7-0D47-402B-A73A-B181004DB6CF}|HelloApp\\HelloApp.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\aspnet\\helloapp\\helloapp\\listplatforms.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7412BFC7-0D47-402B-A73A-B181004DB6CF}|HelloApp\\HelloApp.csproj|solutionrelative:helloapp\\listplatforms.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7412BFC7-0D47-402B-A73A-B181004DB6CF}|HelloApp\\HelloApp.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\aspnet\\helloapp\\helloapp\\wwwroot\\js\\script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{7412BFC7-0D47-402B-A73A-B181004DB6CF}|HelloApp\\HelloApp.csproj|solutionrelative:helloapp\\wwwroot\\js\\script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ListPlatforms.txt",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\aspnet\\HelloApp\\HelloApp\\ListPlatforms.txt",
+              "RelativeDocumentMoniker": "HelloApp\\ListPlatforms.txt",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\aspnet\\HelloApp\\HelloApp\\ListPlatforms.txt",
+              "RelativeToolTip": "HelloApp\\ListPlatforms.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-09-14T17:56:30.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdPlatformServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\aspnet\\HelloApp\\Test\\AdPlatformServiceTests.cs",
+              "RelativeDocumentMoniker": "Test\\AdPlatformServiceTests.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\aspnet\\HelloApp\\Test\\AdPlatformServiceTests.cs",
+              "RelativeToolTip": "Test\\AdPlatformServiceTests.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwCIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T17:17:48.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdPlatformService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\aspnet\\HelloApp\\HelloApp\\Services\\AdPlatformService.cs",
+              "RelativeDocumentMoniker": "HelloApp\\Services\\AdPlatformService.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\aspnet\\HelloApp\\HelloApp\\Services\\AdPlatformService.cs",
+              "RelativeToolTip": "HelloApp\\Services\\AdPlatformService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAhwAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T15:59:00.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "script.js",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\aspnet\\HelloApp\\HelloApp\\wwwroot\\js\\script.js",
+              "RelativeDocumentMoniker": "HelloApp\\wwwroot\\js\\script.js",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\aspnet\\HelloApp\\HelloApp\\wwwroot\\js\\script.js",
+              "RelativeToolTip": "HelloApp\\wwwroot\\js\\script.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-14T11:59:24.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\aspnet\\HelloApp\\HelloApp\\Program.cs",
+              "RelativeDocumentMoniker": "HelloApp\\Program.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\aspnet\\HelloApp\\HelloApp\\Program.cs",
+              "RelativeToolTip": "HelloApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T08:47:10.348Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
